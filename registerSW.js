@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/aow4-unit-roster/sw.js', { scope: '/aow4-unit-roster/' })})}
